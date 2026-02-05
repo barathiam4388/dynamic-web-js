@@ -24,8 +24,17 @@ Projet front-end pour démontrer :
 1. Télécharger / cloner le repo
 2. Ouvrir `index.html` dans un navigateur
 
-## Captures (à ajouter)
-Ajoute des screenshots dans `docs/` puis mets-les ici.
+## 📸 Captures d’écran
+
+### Interface principale
+![Interface principale](docs/screenshot-home.png)
+
+### Validation côté client
+![Validation](docs/screenshot-validation.png)
+
+### Soumission valide
+![Succès](docs/screenshot-success.png)
+
 
 ## Auteur
 Bara Thiam
